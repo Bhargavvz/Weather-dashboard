@@ -1,0 +1,32 @@
+{
+  "ingestion_timestamp": "2026-03-06T01:43:48.411330",
+  "source": "https://api.open-meteo.com/v1/forecast?latitude=17.38&longitude=78.48&current_weather=true",
+  "city": "Hyderabad",
+  "raw_response": {
+    "latitude": 17.375,
+    "longitude": 78.5,
+    "generationtime_ms": 0.052094459533691406,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT",
+    "elevation": 498.0,
+    "current_weather_units": {
+      "time": "iso8601",
+      "interval": "seconds",
+      "temperature": "\u00b0C",
+      "windspeed": "km/h",
+      "winddirection": "\u00b0",
+      "is_day": "",
+      "weathercode": "wmo code"
+    },
+    "current_weather": {
+      "time": "2026-03-05T20:00",
+      "interval": 900,
+      "temperature": 24.6,
+      "windspeed": 1.5,
+      "winddirection": 194,
+      "is_day": 0,
+      "weathercode": 0
+    }
+  }
+}

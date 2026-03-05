@@ -1,0 +1,2 @@
+report_generated_at,city,total_observations,observation_start,observation_end,avg_temperature_c,max_temperature_c,min_temperature_c,avg_windspeed_kmh,max_windspeed_kmh,most_common_weather
+2026-03-06T01:43:56.231202,Hyderabad,4,2026-03-05 20:00:00,2026-03-05 20:00:00,24.6,24.6,24.6,1.5,1.5,Clear sky

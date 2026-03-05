@@ -1,0 +1,5 @@
+city,latitude,longitude,temperature_c,windspeed_kmh,wind_direction_deg,weather_code,observation_time,ingestion_timestamp,weather_description
+Hyderabad,17.375,78.5,24.6,1.5,194,0,2026-03-05 20:00:00,2026-03-06 01:41:55.092186,Clear sky
+Hyderabad,17.375,78.5,24.6,1.5,194,0,2026-03-05 20:00:00,2026-03-06 01:43:48.411330,Clear sky
+Hyderabad,17.375,78.5,24.6,1.5,194,0,2026-03-05 20:00:00,2026-03-06 01:43:52.276907,Clear sky
+Hyderabad,17.375,78.5,24.6,1.5,194,0,2026-03-05 20:00:00,2026-03-06 01:43:56.226009,Clear sky
